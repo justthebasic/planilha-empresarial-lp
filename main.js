@@ -66,4 +66,17 @@ document.addEventListener('DOMContentLoaded', () => {
     stagger: 0.2,
     ease: "power2.out"
   });
+
+  // CTA Animation
+  gsap.from(".cta-button", {
+    scrollTrigger: {
+      trigger: ".cta-button",
+      start: "top 90%",
+    },
+    y: 30,
+    opacity: 0,
+    duration: 0.8,
+    stagger: 0.2,
+    ease: "power3.out"
+  });
 });
